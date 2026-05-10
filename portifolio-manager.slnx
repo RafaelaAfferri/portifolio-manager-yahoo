@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="portifolio-manager/portifolio-manager.fsproj" />
+  <Project Path="Main/Main.fsproj" />
+  <Project Path="portifolio-manager.Tests/portifolio-manager.Tests.fsproj" />
+</Solution>

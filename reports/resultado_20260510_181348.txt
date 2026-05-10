@@ -1,0 +1,16 @@
+Tempo total de simulacao: 125.11s - paralelismo
+
+=== MELHOR CARTEIRA ===
+Acoes       : AAPL, NVDA, GS, AXP, BA, CAT, CVX, XOM
+Sharpe      : 3.7943
+Retorno     : 51.15%
+Volatilidade: 13.48%
+Pesos:
+  AAPL    30.48%
+  NVDA    1.05%
+  GS      15.79%
+  AXP     0.28%
+  BA      0.41%
+  CAT     23.40%
+  CVX     2.50%
+  XOM     26.09%

@@ -1,0 +1,16 @@
+Tempo total de simulacao: 93.96s - parelelismo
+
+=== MELHOR CARTEIRA ===
+Acoes       : AAPL, MSFT, GS, JPM, BA, CAT, CVX, XOM
+Sharpe      : 3.7838
+Retorno     : 50.60%
+Volatilidade: 13.37%
+Pesos:
+  AAPL    34.15%
+  MSFT    0.76%
+  GS      11.73%
+  JPM     0.21%
+  BA      2.61%
+  CAT     23.63%
+  CVX     4.29%
+  XOM     22.61%
